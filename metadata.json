@@ -1,0 +1,7 @@
+{
+  "name": "AI Fitness Companion",
+  "description": "A proactive wellness partner that uses AI to track readiness, check form, and log nutrition visually.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
